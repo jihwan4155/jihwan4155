@@ -85,7 +85,7 @@ I'm currently participating in **SSAFY (Samsung AI Software Academy For Youth)**
 ---
 <div align="center">
 
-### 🐍 My Contribution Snake
+### 🐍 My Contribution Snake 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jihwan4155/jihwan4155/snake-assets/github-contribution-grid-snake-dark.svg?v=1">
