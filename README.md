@@ -37,7 +37,7 @@ I'm currently participating in **SSAFY (Samsung AI Software Academy For Youth)**
 
 | 기간 | 교육 | 상태 |
 |:---:|:---|:---:|
-| 2026.01 ~ 현재 | 삼성청년 SW·AI 아카데미 (SSAFY) 15기 | 진행 중 |
+| 2026.01 ~ 현재 | 삼성청년 SW·AI 아카데미 (SSAFY) 15기 | 수료 |
 | 2018 ~ 2025 | Deakin University · Bachelor of Business (Sport Management) | 졸업 |
 
 ---
